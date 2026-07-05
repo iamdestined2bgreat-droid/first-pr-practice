@@ -11,3 +11,9 @@ A tiny sandbox repo for practicing the GitHub pull request workflow.
 ```
 python greetings.py
 ```
+
+## Testing
+
+```
+python test_greetings.py
+```
